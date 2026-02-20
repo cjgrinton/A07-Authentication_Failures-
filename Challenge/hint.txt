@@ -1,0 +1,3 @@
+The Goal: Log in as the user superadmin to retrieve the flag from the /admin/approval page.
+
+"The developers thought they were being clever by 'scrambling' the username in the cookie. But is Base64 really encryption? Check the cookies in your DevTools Application tab."
